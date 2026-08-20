@@ -1,0 +1,29 @@
+{
+  "providers": {
+    "gigachat": {
+      "type": "openai",
+      "base_url": "http://127.0.0.1:8080/v1",
+      "api_key": "local",
+      "models": [
+        {
+          "id": "GigaChat-2-Max",
+          "name": "GigaChat 2 Max",
+          "context_window": 128000,
+          "default_max_tokens": 8192
+        },
+        {
+          "id": "GigaChat-2-Pro",
+          "name": "GigaChat 2 Pro",
+          "context_window": 128000,
+          "default_max_tokens": 8192
+        },
+        {
+          "id": "GigaChat-2",
+          "name": "GigaChat 2",
+          "context_window": 128000,
+          "default_max_tokens": 8192
+        }
+      ]
+    }
+  }
+}

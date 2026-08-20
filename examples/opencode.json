@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "gigachat": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "GigaChat",
+      "options": {
+        "baseURL": "http://127.0.0.1:8080/v1",
+        "apiKey": "local"
+      },
+      "models": {
+        "GigaChat-2-Max": {
+          "name": "GigaChat 2 Max",
+          "limit": { "context": 128000, "output": 8192 }
+        },
+        "GigaChat-2-Pro": {
+          "name": "GigaChat 2 Pro",
+          "limit": { "context": 128000, "output": 8192 }
+        },
+        "GigaChat-2": {
+          "name": "GigaChat 2",
+          "limit": { "context": 128000, "output": 8192 }
+        }
+      }
+    }
+  }
+}

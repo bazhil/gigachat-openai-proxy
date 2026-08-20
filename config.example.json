@@ -1,0 +1,8 @@
+{
+  "authorization_key": "YOUR_AUTHORIZATION_KEY_HERE",
+  "oauth_url": "https://ngw.devices.sberbank.ru:9443/api/v2/oauth",
+  "scope": "GIGACHAT_API_PERS",
+  "addr": "127.0.0.1",
+  "port": "8080",
+  "log_level": "INFO"
+}

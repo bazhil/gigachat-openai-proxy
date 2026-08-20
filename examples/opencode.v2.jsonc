@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "gigachat": {
+      "name": "GigaChat",
+      "package": "@opencode-ai/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8080/v1"
+      },
+      "models": {
+        "GigaChat-2-Max": { "name": "GigaChat 2 Max" },
+        "GigaChat-2-Pro": { "name": "GigaChat 2 Pro" },
+        "GigaChat-2": { "name": "GigaChat 2" }
+      }
+    }
+  }
+}
