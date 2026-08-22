@@ -1,5 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "model": "gigachat/GigaChat-2-Max",
   "provider": {
     "gigachat": {
       "npm": "@ai-sdk/openai-compatible",
@@ -20,6 +21,9 @@
         "GigaChat-2": {
           "name": "GigaChat 2",
           "limit": { "context": 128000, "output": 8192 }
+        },
+        "GigaChat-2-Lite": {
+          "name": "GigaChat 2 Lite"
         }
       }
     }
